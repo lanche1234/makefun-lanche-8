@@ -1,26 +1,28 @@
-# One-Line Recipe for the Perfect Grilled Cheese Sandwich
-[![make.fun · u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/lanche1234/makefun-lanche-8/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/lanche1234/makefun-lanche-8/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+# The Song on Repeat in Your Headphones the Longest
+[![make.fun · u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/lanche1234/makefun-lanche-8/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63/lanche1234/makefun-lanche-8/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
 
-## The Recipe
+## Why this song
 
-> Spread 1 tbsp butter outside two 1/2-inch sourdough slices, add 1 oz each grated sharp cheddar and Gruyere, and toast in a medium-low pan (300°F) 3 minutes covered, flipping 3 minutes uncovered.
+The song is Radiohead's "Let Down" from OK Computer. I had it on repeat on late nights coming home on the bus last winter, when the streets outside were wet and I did not want to talk to anyone. The verses sit very flat and close to the ground, singing about transport and routines, and I liked that it did not rush to cheer me up.
 
-## Why This Line Works
+## The detail only loopers know
 
-Every measurement and action in the sentence is there so a cook can make the sandwich tonight without guessing. Two 1/2-inch slices of sourdough give enough structure to hold a generous filling without turning dense, and their open crumb crisps into a deep golden shell. The filling is one ounce each of grated sharp cheddar and Gruyere (two ounces total): cheddar brings tangy bite and classic flavor, while Gruyere melts smoothly and adds a nutty, savory depth. Grating the cheese helps it melt evenly before the bread over-browns.
+What kept me pressing replay is the chorus. Thom Yorke sings "One day I am gonna grow wings" while those same guitar arpeggios keep circling underneath, and a high harmony voice rises above his lead line. After hearing the verses hold everything in, that second voice sounds like a window opening for a few seconds. Once you know it is coming, you stop listening to the whole album and just stay inside the stretch of road leading up to it.
 
-Butter measured at one tablespoon goes directly on the outsides of both slices, giving predictable browning and a rich, crisp crust rather than a greasy or dry pan. The heat is set explicitly to medium-low in a pan at 300°F so the bread toasts gently while the interior warms through, with exact timing of three minutes covered on the first side, a flip, and three minutes uncovered on the second side.
+## Why it never wears out
 
-The signature trick is the timed lid: covering the skillet for the first three minutes traps gentle steam around the sandwich, which melts the thick cheese core all the way through without scorching the sourdough. Flipping and toasting uncovered for the final three minutes lets surface moisture escape and crisps both crusts evenly on the pan, so the lid never leaves the sandwich soggy. The result is a shattering, buttery crust around an elastic, fully molten center with sharp cheddar tang and nutty Gruyere richness.
+It never turns that lift into an easy answer. The song itself wonders whether that hope is only a chemical reaction, and the guitars keep their steady pattern going. That mix of tiredness and wanting more stays true on the fiftieth listen the same way it was on the first, so the track never wears itself out.
 
-## Running the Program
+> Radiohead's "Let Down": headphones on, night bus home last winter, replaying the chorus where "One day I am gonna grow wings" lifts into the high second voice above the circling guitar.
 
-Run the entry script with Python 3 from the repository root:
+## Running
 
-```bash
+Run the program with Python 3 (standard library only):
+
+```sh
 python3 main.py
 ```
 
-The script uses only the Python standard library. It reads `MAKEFUN_OUTPUT_DIR` (defaulting to `/output` when unset), creates that directory if needed, and writes the single recipe sentence to `entry.txt` as UTF-8 with LF line endings and no trailing newline.
+It reads `MAKEFUN_OUTPUT_DIR` (defaulting to `/output`), creates that directory if needed, and writes the one-line entry to `entry.txt` in UTF-8 with no byte order mark.
