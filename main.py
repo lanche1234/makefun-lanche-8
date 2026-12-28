@@ -1,33 +1,31 @@
-"""Write a one-line pancake recipe to MAKEFUN_OUTPUT_DIR/entry.txt.
+"""Entry point for the make.fun one-line grilled cheese recipe bounty.
 
-Pure standard library, compatible with Python 3.13 and the grader's
-`python3 -P -s /bot/main.py` invocation (no local module imports).
+Writes a single, self-contained grilled cheese recipe sentence to
+entry.txt inside MAKEFUN_OUTPUT_DIR (default: /output) as UTF-8 text.
 """
 
 import os
 
-# Single-sentence recipe (1-200 characters, one line, no trailing newline).
-# Folding whipped white in after resting traps fresh air cells in relaxed batter.
 ENTRY = (
-    "Mix 2 cups flour to 1.5 cups buttermilk with 2 tsp baking powder, "
-    "rest 15 minutes, fold in 1 whipped egg white to trap fresh air, "
-    "then cook on a 350°F skillet, flip when bubbles break and stay open."
+    "Spread 1 tbsp butter outside two 1/2-inch sourdough slices, "
+    "add 1 oz each grated sharp cheddar and Gruyere, and toast in a medium-low "
+    "pan (300°F) 3 minutes covered, flipping 3 minutes uncovered."
 )
 
 
+def output_directory() -> str:
+    """Return the configured output directory, falling back to /output."""
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+
+
 def main() -> None:
-    """Create the output directory and write entry.txt as UTF-8 with LF endings."""
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-
-    # Assert our own contract before writing so a bad edit fails loudly.
-    if not ENTRY or "\n" in ENTRY or "\r" in ENTRY or not (1 <= len(ENTRY) <= 200):
-        raise ValueError(f"ENTRY violates length/line rules: {len(ENTRY)} chars")
-
-    entry_path = os.path.join(output_dir, "entry.txt")
-    with open(entry_path, "w", encoding="utf-8", newline="\n") as handle:
+    """Create the output directory and write the exact recipe sentence."""
+    out_dir = output_directory()
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, "entry.txt")
+    # newline="\n" keeps LF line endings on every platform; no trailing newline.
+    with open(out_path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(ENTRY)
-
     print(ENTRY)
 
 
